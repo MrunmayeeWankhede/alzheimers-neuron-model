@@ -6,6 +6,12 @@ In early Alzheimer's disease, neuronal activity releases amyloid-beta (Aβ), and
 
 A Morris–Lecar neuron (milliseconds) is coupled to a slow equation for Aβ (hours to days). Using time-scale separation, the system is reduced to a single equation for Aβ, whose equilibria, stability and bifurcations are analyzed. The neuron is also fitted to a mouse layer 5 pyramidal cell from the Allen Cell Types Database.
 
+<p align="center">
+  <img src="figures/hysteresis.gif" width="700" alt="Hysteresis: the healthy state is lost when clearance drops to 0.43, and recovery needs clearance above 1.64">
+</p>
+
+<p align="center"><em>Once Aβ crosses the tipping point, restoring normal clearance isn't enough. Recovery needs 1.64× normal.</em></p>
+
 ## Main results
 
 - **Loss of inhibition makes the neuron hyperexcitable -** Reducing the leak conductance to 40% of healthy lowers the firing threshold from 40 to 8 µA/cm². It moves the onset of depolarization block from 118 to 70 µA/cm². The same neuron can therefore be hyperactive under weak input and silent under strong input.
