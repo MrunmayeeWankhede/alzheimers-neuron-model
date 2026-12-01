@@ -4,7 +4,7 @@ Final project for Biological Circuit Design, Fall 2026.
 
 In early Alzheimer's disease, neuronal activity releases amyloid-beta (Aβ), and Aβ makes neurons more excitable. This project models that loop as a feedback circuit and asks whether it creates a tipping point: a level of Aβ beyond which restoring Aβ clearance no longer returns the neuron to a healthy state.
 
-A Morris–Lecar neuron (milliseconds) is coupled to a slow equation for Aβ (hours to days). Using time-scale separation, the system is reduced to a single equation for Aβ, whose equilibria, stability and bifurcations are analyzed. The neuron is also fitted to a mouse layer 5 pyramidal cell from the Allen Cell Types Database.
+A Morris-Lecar neuron (milliseconds) is coupled to a slow equation for Aβ (hours to days). Using time-scale separation, the system is reduced to a single equation for Aβ, whose equilibria, stability and bifurcations are analyzed. The neuron is also fitted to a mouse layer 5 pyramidal cell from the Allen Cell Types Database.
 
 <p align="center">
   <img src="figures/hysteresis.gif" width="700" alt="Hysteresis: the healthy state is lost when clearance drops to 0.43, and recovery needs clearance above 1.64">
@@ -16,7 +16,7 @@ A Morris–Lecar neuron (milliseconds) is coupled to a slow equation for Aβ (ho
 
 - **Loss of inhibition makes the neuron hyperexcitable -** Reducing the leak conductance to 40% of healthy lowers the firing threshold from 40 to 8 µA/cm². It moves the onset of depolarization block from 118 to 70 µA/cm². The same neuron can therefore be hyperactive under weak input and silent under strong input.
 
-- **The activity–amyloid loop is bistable -** A healthy state (low Aβ, silent neuron) and a diseased state (high Aβ, neuron firing at about 19 Hz) are both stable, separated by an unstable tipping point.
+- **The activity-amyloid loop is bistable -** A healthy state (low Aβ, silent neuron) and a diseased state (high Aβ, neuron firing at about 19 Hz) are both stable, separated by an unstable tipping point.
   
 - **Clearance shows hysteresis -** The healthy state is lost when clearance falls below 0.43 of normal, but once the neuron is diseased, restoring normal clearance does not reverse it. Recovery requires clearance 1.64 times normal (1.81 for the neuron fitted to real data).
 
